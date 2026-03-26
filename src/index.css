@@ -1,0 +1,12 @@
+@import "tailwindcss";
+body{
+    font-family:"Sorts Mill Goudy", serif ;
+    background-color:var(--background);
+}
+
+:root {
+  --background: #FFF5F8;
+  --buttons: #E91E63;
+  --text: #37252C;
+  --family:"Montserrat", "sans-serif"
+}

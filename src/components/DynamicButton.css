@@ -1,0 +1,27 @@
+.letter{
+  font-size:15rem; 
+  font-weight:bold;
+  cursor:pointer;  
+  line-height: 1;
+  padding: 30px;
+
+  background: linear-gradient(to top, #37252C 50%, white 50%);
+  background-size:100% 200%;
+  background-position:0 0;
+
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+
+  transition: background-position 1.2s ease;
+}
+
+.letter:hover{
+  background-position:0 100%;
+}
+
+@media (max-width:640px) {
+  .letter{
+    font-size: 8rem;
+    padding: 20px;
+  }
+}
