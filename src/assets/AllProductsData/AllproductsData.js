@@ -1,0 +1,99 @@
+import product from "../sjImages/sjNecklace1.png"
+
+export const allProducts = [
+    {
+        id:"1",
+        productName:"Necklace",
+        productPrice:"1200",
+        productCategory:"Necklace",
+        productImage:product,
+        productDesc:""
+    },
+    {
+        id:"2",
+        productName:"Necklace",
+        productPrice:"1000",
+        productCategory:"Necklace",
+        productImage:product,
+        productDesc:""
+    },
+    {
+        id:"3",
+        productName:"Necklace",
+        productPrice:"1050",
+        productCategory:"Necklace",
+        productImage:product,
+        productDesc:""
+    },
+    {
+        id:"4",
+        productName:"Earrings",
+        productPrice:"100",
+        productCategory:"Earrings",
+        productImage:product,
+        productDesc:""
+    },
+    {
+        id:"5",
+        productName:"Earrings",
+        productPrice:"230",
+        productCategory:"Earrings",
+        productImage:product,
+        productDesc:""
+    },{
+        id:"6",
+        productName:"Earrings",
+        productPrice:"170",
+        productCategory:"Earrings",
+        productImage:product,
+        productDesc:""
+    },
+    {
+        id:"7",
+        productName:"Necklace Set",
+        productPrice:"1070",
+        productCategory:"Necklace Set",
+        productImage:product,
+        productDesc:""
+    },
+    {
+        id:"8",
+        productName:"Necklace Set",
+        productPrice:"1099",
+        productCategory:"Necklace Set",
+        productImage:product,
+        productDesc:""
+    },
+    {
+        id:"9",
+        productName:"Necklace Set",
+        productPrice:"1299",
+        productCategory:"Necklace Set",
+        productImage:product,
+        productDesc:""
+    },
+    {
+        id:"10",
+        productName:"Braclet",
+        productPrice:"299",
+        productCategory:"Braclet",
+        productImage:product,
+        productDesc:""
+    },
+    {
+        id:"11",
+        productName:"Braclet",
+        productPrice:"399",
+        productCategory:"Braclet",
+        productImage:product,
+        productDesc:""
+    },
+    {
+        id:"12",
+        productName:"Braclet",
+        productPrice:"499",
+        productCategory:"Braclet",
+        productImage:product,
+        productDesc:""
+    },
+]
